@@ -122,4 +122,9 @@ JSON Analysis (MITRE · confidence · actions)
 
 
 ## Screenshots
-See `docs/screenshots/` for dashboard and analysis examples.
+
+### Wazuh Dashboard
+![Wazuh Dashboard](docs/screenshots/wazuh-dashboard.png)
+
+### SOC Copilot Analysis
+![SOC Copilot Analysis](docs/screenshots/soc-copilot-analysis.png)
