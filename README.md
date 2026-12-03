@@ -109,3 +109,17 @@ curl -X POST http://localhost:8000/analyze \
 
 ## Author
 Arij — SOC Analyst Portfolio Project
+
+## Architecture diagram
+
+Wazuh Agent → Wazuh Manager → Custom Script → FastAPI (port 8000)
+↓
+Enrichissement (AbuseIPDB)
+↓
+Ollama Mistral 7B (local)
+↓
+JSON Analysis (MITRE · confidence · actions)
+
+
+## Screenshots
+See `docs/screenshots/` for dashboard and analysis examples.
